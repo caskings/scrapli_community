@@ -1,6 +1,6 @@
 """scrapli_community.ipinfusion.ocnos.ipinfusion_ocnos"""
-from scrapli.driver.network.base_driver import PrivilegeLevel
 
+from scrapli.driver.network.base_driver import PrivilegeLevel
 from scrapli_community.ipinfusion.ocnos.async_driver import (
     default_async_on_close,
     default_async_on_open,
@@ -13,7 +13,7 @@ from scrapli_community.ipinfusion.ocnos.sync_driver import (
 DEFAULT_PRIVILEGE_LEVELS = {
     "exec": (
         PrivilegeLevel(
-            pattern=r"^\([a-z0-9.\-_]{1,63}\)\s>$",
+            pattern=r"^[a-z0-9.\-_]{1,63}>$",
             name="exec",
             previous_priv="",
             deescalate="",
@@ -24,7 +24,7 @@ DEFAULT_PRIVILEGE_LEVELS = {
     ),
     "privilege_exec": (
         PrivilegeLevel(
-            pattern=r"^\([a-z0-9.\-_]{1,63}\)\s#$",
+            pattern=r"^[a-z0-9.\-_]{1,63}#$",
             name="privilege_exec",
             previous_priv="exec",
             deescalate="exit",
@@ -35,7 +35,7 @@ DEFAULT_PRIVILEGE_LEVELS = {
     ),
     "configuration": (
         PrivilegeLevel(
-            pattern=r"^\([a-z0-9.\-_]{1,63}\)\s\([\w.\-@/:+ ]{1,32}\)#$",
+            pattern=r"^[a-z0-9.\-_]{1,63}\([\w.\-@/:+ ]{1,32}\)#$",
             name="configuration",
             previous_priv="privilege_exec",
             deescalate="end",

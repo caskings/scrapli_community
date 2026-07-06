@@ -12,7 +12,6 @@ from scrapli_community.ipinfusion.ocnos.ipinfusion_ocnos import DEFAULT_PRIVILEG
         ("privilege_exec", "sw-whatever#"),
         ("configuration", "sw-whatever(config)#"),
         ("configuration", "sw-whatever(config-if)#"),
-
     ],
     ids=[
         "ssh_prompt_exec",
@@ -21,8 +20,6 @@ from scrapli_community.ipinfusion.ocnos.ipinfusion_ocnos import DEFAULT_PRIVILEG
         "ssh_prompt_configuration_interface",
     ],
 )
-
-
 def test_default_prompt_patterns(priv_pattern):
     priv_level_name = priv_pattern[0]
     prompt = priv_pattern[1]
