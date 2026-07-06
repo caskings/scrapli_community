@@ -58,9 +58,10 @@ SCRAPLI_PLATFORM = {
         "failed_when_contains": [
             "Ambiguous command",
             "Command not found / Incomplete command. Use ? to list commands.",
-            "Invalid input.",
+            "% Invalid input",
             "Unrecognized command",
-            "% Invalid input detected at '^' marker.",
+            "% Incomplete command.",
+            "% validation failed for %",
         ],
         "textfsm_platform": "",
         "genie_platform": "",
